@@ -57,7 +57,7 @@
     "axios": "^1.7.4",
     "imapflow": "^2.10.0",
     "mailparser": "^3.6.5",
-    "nodemailer": "^8.0.1"
+    "nodemailer": "^10.6.3"
   },
   "files": [
     "dist",
